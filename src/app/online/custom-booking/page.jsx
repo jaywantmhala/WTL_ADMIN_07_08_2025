@@ -2371,9 +2371,15 @@ const Bookings = () => {
                         index % 2 === 0 ? "bg-gray-50" : "bg-white"
                       } hover:bg-gray-100`}
                     >
-                      <td className="px-2 py-2 text-gray-700 text-xs">
-                        {row.bookingId}
-                      </td>
+                     <td className="px-2 py-2 text-gray-700 text-xs">
+  <div className="flex flex-col">
+      <span className="font-medium">{row.bookingId}</span>
+
+    <span className="font-medium">{row.name}</span>
+    <span>{row.phone}</span>
+    <span className="text-gray-500">{row.email}</span>
+  </div>
+</td>
                       <td className="px-2 py-2 text-gray-700 text-xs">
                         {row.userPickup}
                       </td>

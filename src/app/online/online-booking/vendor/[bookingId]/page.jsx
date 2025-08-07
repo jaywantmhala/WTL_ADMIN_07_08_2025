@@ -827,6 +827,29 @@ const Page = () => {
                   <td className="p-2">{booking.gst}</td>
                 </tr>
                 <tr className="border-b">
+                  <th className="p-2 bg-gray-100">Payment Method</th>
+                  <td className="p-2">{booking.paymentMethod || "N/A"}</td>
+                </tr>
+                <tr className="border-b">
+                  <th className="p-2 bg-gray-100">Payment Status</th>
+                  <td className="p-2">{booking.paymentStatus || "N/A"}</td>
+                </tr><tr className="border-b">
+                  <th className="p-2 bg-gray-100">Payment Type</th>
+                  <td className="p-2">{booking.paymentType || "N/A"}</td>
+                </tr>
+                  
+                  <tr className="border-b">
+                  <th className="p-2 bg-gray-100">Payment Amount</th>
+                  <td className="p-2">{booking.paymentAmount || "N/A"}</td>
+                </tr>
+
+                  
+                  <tr className="border-b">
+                  <th className="p-2 bg-gray-100">Remaining Amount</th>
+                  <td className="p-2">{booking.remainingAmount || "N/A"}</td>
+                </tr>
+                
+                <tr className="border-b">
                   <th className="p-2 bg-gray-100">Service Charge</th>
                   <td className="p-2">{booking.serviceCharge}</td>
                 </tr>
